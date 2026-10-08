@@ -1,0 +1,38 @@
+.navbar {
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.slidesdocs.com%2Fresponsive-images%2Fbackground%2Fdoodle-nature-creative-white-water-decoration-powerpoint-background_4a596df4ef__960_540.jpg&f=1&nofb=1&ipt=0f4c1f2bc1bc992e2b84c1158a524c98e4b2747ca014d13ef41bb9d76d90ca6d&ipo=images);
+    background-size: cover;
+}
+
+.navbar h1 {
+    color: #264734;
+}
+
+h1, h2 {
+    font-family: "Isometra", Impact, sans-serif;
+}
+
+.flex-grow-1 h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.flex-grow-1 p {
+    text-align: center;
+}
+
+.twoLists {
+    display: flex;
+}
+
+.icontotext {
+    display: inline;
+}
+
+.container img {
+    height: 500px;
+    width: 400px;
+}
+
+body {
+    background-color: #f2f0ef !important;
+}
