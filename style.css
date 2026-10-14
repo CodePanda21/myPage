@@ -1,0 +1,35 @@
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F26536326.gif&f=1&nofb=1&ipt=13645bfb8a01c7a075c91789c421d44078f245f94b4351dbd5fbba784533da05&ipo=images);
+}
+
+.ascii-art {
+    font-family: monospace;
+    font-size: 1vw;
+    color: darkslateblue;
+}
+
+a:link {
+    color: darkslateblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orangered;
+    text-decoration: none;
+}
+
+a:visited {
+    color: greenyellow;
+    text-decoration: none;
+}
