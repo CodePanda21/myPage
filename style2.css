@@ -1,21 +1,20 @@
-html {
-  height: 100%;
-}
-
 body {
-  height: 100%;
   background-color: #242424 !important;
 }
 
 main {
-  height: 100%;
   display: flex;
   align-items: center;
 }
 
-.container-fluid {
-  margin-top: 15%;
-  margin-bottom: 15%;
+#line {
+  border: 2px dashed whitesmoke;
+  height: 0px;
+  margin-top: 5%;
+}
+
+#projectTop {
+  margin-top: 0%;
 }
 
 /* Styling for text */
@@ -35,6 +34,10 @@ p, ul {
   color: whitesmoke;
 }
 
+.card-text {
+  color: darkslategrey;
+}
+
 /*  Responsive styling for image */
 
 @media (max-width: 576px) {
@@ -49,10 +52,21 @@ p, ul {
   }
 }
 
+@media (min-width: 576px) and (max-width:992px){
+  .container-fluid {
+    padding-top: 75px;
+    /* padding-bottom: 10%; */
+  }
+}
+
 @media (min-width: 992px) {
   img {
     position: static;
     width: 50%;
+  }
+
+  .container-fluid {
+    margin-top: 100px;
   }
 }
 
